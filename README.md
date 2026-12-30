@@ -2,19 +2,45 @@
 
 I build interactive websites with three.js and WebGL, and narrative games with Unity, under the name [Altaxia](https://www.altaxia.fr). I am based in Bordeaux, France, and I work remotely in French or English.
 
-Pick a banner to open the project.
+<h2 aria-label="Projects">ℙℝ𝕆𝕁𝔼ℂ𝕋𝕊</h2>
 
-<p align="center"><a href="https://leiaperch.github.io/neve-arete/"><img src="images/neve-arete.svg" width="100%" alt="Névé Arête: a red and white mountaineering watch"></a></p>
-<p align="center"><a href="https://www.altaxia.fr/projets/valmyr/"><img src="images/valmyr.svg" width="100%" alt="Valmyr: travellers walking past a giant sword under a red sky"></a></p>
-<p align="center"><a href="https://www.altaxia.fr/projets/halewater/"><img src="images/halewater.svg" width="100%" alt="Halewater: a cobbled street between timber-framed houses in evening light"></a></p>
-<p align="center"><a href="https://leiaperch.github.io/sous-le-ciseau/"><img src="images/sous-le-ciseau.svg" width="100%" alt="Sous le ciseau: a crowned statue drawn in particles, seen from behind"></a></p>
-<p align="center"><a href="https://leiaperch.github.io/aurore-configurateur/"><img src="images/aurore.svg" width="100%" alt="Aurore: a green concept car with its doors raised"></a></p>
-<p align="center"><a href="https://leiaperch.github.io/soda/"><img src="images/soda.svg" width="100%" alt="SODA: a skater on a glossy road through a neon arcade"></a></p>
+Pick a picture to open the project.
 
-**On the web.** [Aurore](https://github.com/leiaperch/aurore-configurateur) is a car configurator with live pricing, [Sous le ciseau](https://github.com/leiaperch/sous-le-ciseau) a museum visit made of particles, and [Névé Arête](https://github.com/leiaperch/neve-arete) the launch page of a watch.
+<p align="center">
+<a href="https://leiaperch.github.io/neve-arete/"><img src="images/neve-arete.svg" width="49%" alt="Névé Arête: a white mountaineering watch on red fibre"></a>
+<a href="https://www.altaxia.fr/projets/valmyr/"><img src="images/valmyr.svg" width="49%" alt="Valmyr: travellers walking past a giant sword under a red sky"></a>
+</p>
+<p align="center">
+<a href="https://www.altaxia.fr/projets/halewater/"><img src="images/halewater.svg" width="49%" alt="Halewater: a cobbled street between timber-framed houses in evening light"></a>
+<a href="https://leiaperch.github.io/nexus-2049/"><img src="images/nexus-2049.svg" width="49%" alt="NEXUS 2049: a city of towers and bridges on an estuary"></a>
+</p>
+<p align="center">
+<a href="https://leiaperch.github.io/sous-le-ciseau/"><img src="images/sous-le-ciseau.svg" width="49%" alt="Sous le ciseau: a crowned bronze statue in a dark gallery"></a>
+<a href="https://www.altaxia.fr/projets/toizo/"><img src="images/toizo.svg" width="49%" alt="Toizo: a small garden house seen from above"></a>
+</p>
+<p align="center">
+<a href="https://leiaperch.github.io/aurore-configurateur/"><img src="images/aurore.svg" width="49%" alt="Aurore: a blue concept car with bronze wheels"></a>
+<a href="https://leiaperch.github.io/soda/"><img src="images/soda.svg" width="49%" alt="SODA: a skater on a glossy road through a neon arcade"></a>
+</p>
 
-**Games.** [Valmyr](https://github.com/leiaperch/valmyr) is a walk through a dark fantasy world, [Halewater](https://github.com/leiaperch/halewater-unity) a first-person story in a spa town, and [SODA](https://github.com/leiaperch/soda) a one-thumb runner you can play in the browser. [Sunjunk](https://github.com/leiaperch/sunjunk) is a co-op monster hunt with its own server, and in [SILLON](https://github.com/leiaperch/neon-roll) the music draws the level.
+<h2 aria-label="On the web">𝕆ℕ&nbsp;&nbsp;𝕋ℍ𝔼&nbsp;&nbsp;𝕎𝔼𝔹</h2>
 
-**Need a 3D product page, an interactive experience or a showcase site?** Write to [hello@altaxia.fr](mailto:hello@altaxia.fr), or see [all my projects](https://www.altaxia.fr/projets/).
+- [Aurore](https://github.com/leiaperch/aurore-configurateur): a car configurator with live pricing
+- [Névé Arête](https://github.com/leiaperch/neve-arete): the launch page of a mountaineering watch
+- [Sous le ciseau](https://github.com/leiaperch/sous-le-ciseau): a museum visit made of particles
+- [Toizo](https://www.altaxia.fr/projets/toizo/): draw the floor plan of a home, furnish it in 3D, then take a photo of it (in development)
+
+<h2 aria-label="Games">𝔾𝔸𝕄𝔼𝕊</h2>
+
+- [Valmyr](https://github.com/leiaperch/valmyr): a walk through a dark fantasy world
+- [Halewater](https://github.com/leiaperch/halewater-unity): a first-person story in a spa town
+- [NEXUS 2049](https://github.com/leiaperch/nexus-2049): run a city for twenty years, building by building
+- [SODA](https://github.com/leiaperch/soda): a one-thumb runner, playable in the browser
+- [Sunjunk](https://github.com/leiaperch/sunjunk): a co-op monster hunt with its own server
+- [SILLON](https://github.com/leiaperch/neon-roll): a rhythm game where the music draws the level
+
+<h2 aria-label="Work with me">𝕎𝕆ℝ𝕂&nbsp;&nbsp;𝕎𝕀𝕋ℍ&nbsp;&nbsp;𝕄𝔼</h2>
+
+Need a 3D product page, an interactive experience or a showcase site? Write to [hello@altaxia.fr](mailto:hello@altaxia.fr), or see [all my projects](https://www.altaxia.fr/projets/).
 
 Développeuse front-end 3D à Bordeaux : le site [altaxia.fr](https://www.altaxia.fr) est en français.
