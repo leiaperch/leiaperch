@@ -2,7 +2,7 @@
 
 I build interactive websites with three.js and WebGL, and narrative games with Unity, under the name [Altaxia](https://www.altaxia.fr). I am based in Bordeaux, France, and I work remotely in French or English.
 
-<h2 aria-label="Projects">𝙋𝙍𝙊𝙅𝙀𝘾𝙏𝙎</h2>
+## 𝙋𝙍𝙊𝙅𝙀𝘾𝙏𝙎
 
 Pick a picture to open the project.
 
@@ -23,14 +23,14 @@ Pick a picture to open the project.
 <a href="https://leiaperch.github.io/soda/"><img src="images/soda.svg" width="49%" alt="SODA: a skater on a glossy road through a neon arcade"></a>
 </p>
 
-<h2 aria-label="On the web">𝙊𝙉 𝙏𝙃𝙀 𝙒𝙀𝘽</h2>
+## 𝙊𝙉 𝙏𝙃𝙀 𝙒𝙀𝘽
 
 - [Aurore](https://github.com/leiaperch/aurore-configurateur): a car configurator with live pricing
 - [Névé Arête](https://github.com/leiaperch/neve-arete): the launch page of a mountaineering watch
 - [Sous le ciseau](https://github.com/leiaperch/sous-le-ciseau): a museum visit made of particles
 - [Toizo](https://www.altaxia.fr/projets/toizo/): draw the floor plan of a home, furnish it in 3D, then take a photo of it (in development)
 
-<h2 aria-label="Games">𝙂𝘼𝙈𝙀𝙎</h2>
+## 𝙂𝘼𝙈𝙀𝙎
 
 - [Valmyr](https://github.com/leiaperch/valmyr): a walk through a dark fantasy world
 - [Halewater](https://github.com/leiaperch/halewater-unity): a first-person story in a spa town
@@ -39,7 +39,7 @@ Pick a picture to open the project.
 - [Sunjunk](https://github.com/leiaperch/sunjunk): a co-op monster hunt with its own server
 - [SILLON](https://github.com/leiaperch/neon-roll): a rhythm game where the music draws the level
 
-<h2 aria-label="Work with me">𝙒𝙊𝙍𝙆 𝙒𝙄𝙏𝙃 𝙈𝙀</h2>
+## 𝙒𝙊𝙍𝙆 𝙒𝙄𝙏𝙃 𝙈𝙀
 
 Need a 3D product page, an interactive experience or a showcase site? Write to [hello@altaxia.fr](mailto:hello@altaxia.fr), or see [all my projects](https://www.altaxia.fr/projets/).
 
