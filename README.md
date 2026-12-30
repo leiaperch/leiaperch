@@ -39,6 +39,13 @@ Pick a picture to open the project.
 - [Sunjunk](https://github.com/leiaperch/sunjunk): a co-op monster hunt with its own server
 - [SILLON](https://github.com/leiaperch/neon-roll): a rhythm game where the music draws the level
 
+## 𝙊𝙉 𝙂𝙊𝙊𝙂𝙇𝙀 𝙋𝙇𝘼𝙔
+
+- [Relicat](https://play.google.com/store/apps/details?id=com.relicat.app): search a missing person's phone and find out what happened
+- [Lullbreakers](https://play.google.com/store/apps/details?id=com.altaxia.lullbreakers): a card roguelike played to music
+
+[See all my published games](https://play.google.com/store/apps/developer?id=Altaxiaa).
+
 ## 𝙒𝙊𝙍𝙆 𝙒𝙄𝙏𝙃 𝙈𝙀
 
 Need a 3D product page, an interactive experience or a showcase site? Write to [hello@altaxia.fr](mailto:hello@altaxia.fr), or see [all my projects](https://www.altaxia.fr/projets/).
