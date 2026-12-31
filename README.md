@@ -38,6 +38,8 @@ Pick a picture to open the project.
 - [SODA](https://github.com/leiaperch/soda): a one-thumb runner, playable in the browser
 - [Sunjunk](https://github.com/leiaperch/sunjunk): a co-op monster hunt with its own server
 - [SILLON](https://github.com/leiaperch/neon-roll): a rhythm game where the music draws the level
+- [Canopée](https://github.com/leiaperch/canopee): a 3D zoo to build and run, with 29 species
+- [Encore Une !](https://github.com/leiaperch/encore-une): a prank game in tribute to an Amstrad classic
 
 ## 𝙊𝙉 𝙂𝙊𝙊𝙂𝙇𝙀 𝙋𝙇𝘼𝙔
 
